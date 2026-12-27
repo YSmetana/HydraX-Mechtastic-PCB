@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "HydraX")(type "KiCad")(uri "${KIPRJMOD}/HydraX.pretty")(options "")(descr ""))
+)

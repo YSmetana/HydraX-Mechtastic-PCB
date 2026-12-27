@@ -45,3 +45,5 @@ fp-info-cache
 .DS_Store
 .vscode
 HydraX-Meshtastic-PCB-backups
+# KiCad lock files
+*.lck
